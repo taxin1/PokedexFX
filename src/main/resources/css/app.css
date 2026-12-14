@@ -1,0 +1,338 @@
+/* PokedexFX - minimal aesthetic theme */
+
+.root {
+    -fx-font-family: "Segoe UI", "Inter", "SF Pro Text", "Helvetica Neue", Arial, sans-serif;
+    -fx-background-color: #F6F7FB;
+    -fx-text-fill: #1F2A37;
+    -fx-font-size: 13px;
+}
+
+.app-root {
+    -fx-background-color: linear-gradient(to bottom, #F7F8FC, #F2F4F8);
+}
+
+.app-header {
+    -fx-background-color: rgba(255,255,255,0.85);
+    -fx-border-color: #E8EBF0;
+    -fx-border-width: 0 0 1 0;
+}
+
+.app-title {
+    -fx-font-size: 30px;
+    -fx-font-weight: 800;
+    -fx-text-fill: #1F2A37;
+}
+
+.app-subtitle {
+    -fx-font-size: 13px;
+    -fx-text-fill: #6B7280;
+}
+
+.search-field {
+    -fx-background-color: #FFFFFF;
+    -fx-background-radius: 12;
+    -fx-border-color: #E3E7EE;
+    -fx-border-radius: 12;
+    -fx-padding: 10 14 10 14;
+    -fx-prompt-text-fill: #9AA3AF;
+    -fx-text-fill: #1F2A37;
+}
+.search-field:focused {
+    -fx-border-color: #C9D6FF;
+    -fx-effect: dropshadow(gaussian, rgba(99,102,241,0.12), 12, 0.1, 0, 2);
+}
+
+.filter-combo {
+    -fx-background-color: #FFFFFF;
+    -fx-background-radius: 12;
+    -fx-border-color: #E3E7EE;
+    -fx-border-radius: 12;
+    -fx-padding: 4 8 4 8;
+}
+.filter-combo:focused {
+    -fx-border-color: #C9D6FF;
+}
+.combo-box .list-cell {
+    -fx-text-fill: #374151;
+}
+
+.toggle-pill {
+    -fx-background-color: #FFFFFF;
+    -fx-background-radius: 999;
+    -fx-border-color: #E3E7EE;
+    -fx-border-radius: 999;
+    -fx-padding: 8 14 8 14;
+    -fx-text-fill: #4B5563;
+    -fx-cursor: hand;
+}
+.toggle-pill:selected {
+    -fx-background-color: #FFF1F2;
+    -fx-border-color: #FECDD3;
+    -fx-text-fill: #E11D48;
+}
+
+.ghost-button {
+    -fx-background-color: transparent;
+    -fx-text-fill: #4B5563;
+    -fx-padding: 8 12 8 12;
+    -fx-background-radius: 10;
+    -fx-cursor: hand;
+    -fx-border-color: transparent;
+}
+.ghost-button:hover {
+    -fx-background-color: #EEF1F5;
+}
+
+.primary-button {
+    -fx-background-color: #3B82F6;
+    -fx-text-fill: white;
+    -fx-background-radius: 10;
+    -fx-padding: 10 16 10 16;
+    -fx-font-weight: bold;
+    -fx-cursor: hand;
+}
+.primary-button:hover {
+    -fx-background-color: #2563EB;
+}
+
+.secondary-button {
+    -fx-background-color: #FFFFFF;
+    -fx-text-fill: #374151;
+    -fx-background-radius: 10;
+    -fx-border-color: #E3E7EE;
+    -fx-border-radius: 10;
+    -fx-padding: 9 14 9 14;
+    -fx-cursor: hand;
+}
+.secondary-button:hover {
+    -fx-background-color: #F8FAFC;
+}
+
+.content-scroll {
+    -fx-background-color: transparent;
+    -fx-background: transparent;
+}
+.content-scroll > .viewport {
+    -fx-background-color: transparent;
+}
+
+.browse-view {
+    -fx-background-color: transparent;
+}
+
+.pokemon-card {
+    -fx-background-color: #FFFFFF;
+    -fx-background-radius: 18;
+    -fx-border-color: #EDF0F4;
+    -fx-border-radius: 18;
+    -fx-effect: dropshadow(gaussian, rgba(31,41,55,0.06), 14, 0.12, 0, 4);
+    -fx-cursor: hand;
+}
+.pokemon-card:hover {
+    -fx-effect: dropshadow(gaussian, rgba(31,41,55,0.12), 20, 0.16, 0, 8);
+    -fx-border-color: #E1E7F0;
+    -fx-translate-y: -2;
+}
+
+.card-image-wrap {
+    -fx-background-color: linear-gradient(to bottom, #F7F8FA, #F0F3F7);
+    -fx-background-radius: 14;
+    -fx-alignment: center;
+}
+
+.card-id {
+    -fx-text-fill: #8A94A3;
+    -fx-font-size: 12px;
+    -fx-font-weight: 700;
+}
+
+.card-name {
+    -fx-text-fill: #1F2A37;
+    -fx-font-size: 18px;
+    -fx-font-weight: 700;
+}
+
+.card-types {
+    -fx-min-height: 26;
+}
+
+.fav-button {
+    -fx-background-color: transparent;
+    -fx-padding: 4 6 4 6;
+    -fx-font-size: 16px;
+    -fx-cursor: hand;
+    -fx-background-radius: 8;
+}
+.fav-button:hover {
+    -fx-background-color: #F6F7F9;
+}
+.fav-active {
+    -fx-text-fill: #E11D48;
+}
+.fav-inactive {
+    -fx-text-fill: #CBD5E1;
+}
+
+.muted {
+    -fx-text-fill: #6B7280;
+}
+
+/* Detail view */
+.detail-view {
+    -fx-background-color: transparent;
+}
+
+.detail-hero {
+    -fx-background-color: #FFFFFF;
+    -fx-background-radius: 24;
+    -fx-border-color: #EDF0F4;
+    -fx-border-radius: 24;
+    -fx-effect: dropshadow(gaussian, rgba(31,41,55,0.06), 18, 0.12, 0, 6);
+}
+
+.detail-hero-image {
+    -fx-background-color: linear-gradient(to bottom, #F7F8FA, #EFF2F7);
+    -fx-background-radius: 20;
+}
+
+.detail-id {
+    -fx-font-size: 14px;
+    -fx-font-weight: 700;
+    -fx-text-fill: #8A94A3;
+}
+
+.detail-name {
+    -fx-font-size: 40px;
+    -fx-font-weight: 800;
+    -fx-text-fill: #1F2A37;
+}
+
+.detail-description {
+    -fx-font-size: 14px;
+    -fx-text-fill: #4B5563;
+    -fx-line-spacing: 3px;
+}
+
+.section-title {
+    -fx-font-size: 18px;
+    -fx-font-weight: 700;
+    -fx-text-fill: #1F2A37;
+}
+
+.section-label {
+    -fx-font-size: 12px;
+    -fx-font-weight: 700;
+    -fx-text-fill: #6B7280;
+    -fx-text-transform: uppercase;
+}
+
+.panel {
+    -fx-background-color: #FFFFFF;
+    -fx-background-radius: 18;
+    -fx-border-color: #EDF0F4;
+    -fx-border-radius: 18;
+}
+
+.meta-block {
+    -fx-background-color: #F8FAFC;
+    -fx-background-radius: 12;
+    -fx-min-width: 120;
+}
+.meta-label {
+    -fx-font-size: 11px;
+    -fx-text-fill: #6B7280;
+    -fx-font-weight: 700;
+}
+.meta-value {
+    -fx-font-size: 16px;
+    -fx-text-fill: #1F2A37;
+    -fx-font-weight: 700;
+}
+
+.ability-chip {
+    -fx-background-color: #F3F4F6;
+    -fx-text-fill: #374151;
+    -fx-padding: 6 10 6 10;
+    -fx-background-radius: 999;
+    -fx-font-size: 12px;
+}
+
+.stat-name {
+    -fx-text-fill: #4B5563;
+    -fx-font-size: 12px;
+    -fx-font-weight: 600;
+}
+.stat-value {
+    -fx-text-fill: #1F2A37;
+    -fx-font-size: 12px;
+    -fx-font-weight: 700;
+}
+
+.evo-card {
+    -fx-background-color: #F8FAFC;
+    -fx-background-radius: 14;
+    -fx-border-color: #EDF0F4;
+    -fx-border-radius: 14;
+    -fx-cursor: hand;
+}
+.evo-card:hover {
+    -fx-background-color: #F1F5F9;
+}
+.evo-card-current {
+    -fx-border-color: #C7D7FE;
+    -fx-background-color: #F5F8FF;
+}
+.evo-name {
+    -fx-font-weight: 700;
+    -fx-text-fill: #1F2A37;
+}
+.evo-arrow {
+    -fx-font-size: 22px;
+    -fx-text-fill: #9CA3AF;
+    -fx-padding: 0 6 0 6;
+}
+.evo-scroll {
+    -fx-background-color: transparent;
+    -fx-background: transparent;
+}
+.evo-scroll > .viewport {
+    -fx-background-color: transparent;
+}
+
+.status-bar {
+    -fx-background-color: rgba(255,255,255,0.8);
+    -fx-border-color: #E8EBF0;
+    -fx-border-width: 1 0 0 0;
+}
+.status-label {
+    -fx-text-fill: #6B7280;
+    -fx-font-size: 12px;
+}
+
+.empty-state {
+    -fx-background-color: transparent;
+}
+.empty-title {
+    -fx-font-size: 20px;
+    -fx-font-weight: 700;
+    -fx-text-fill: #1F2A37;
+}
+
+/* Scrollbars */
+.scroll-bar:vertical, .scroll-bar:horizontal {
+    -fx-background-color: transparent;
+}
+.scroll-bar .track {
+    -fx-background-color: transparent;
+}
+.scroll-bar .thumb {
+    -fx-background-color: #D7DEE7;
+    -fx-background-radius: 999;
+}
+.scroll-bar .thumb:hover {
+    -fx-background-color: #BFCADB;
+}
+
+.label {
+    -fx-text-fill: #1F2A37;
+}
